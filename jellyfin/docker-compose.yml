@@ -13,6 +13,9 @@ services:
       - type: bind
         source: ./media
         target: /media
+      - type: bind
+        source: /home/ruslan/sata/jellyfin_data
+        target: /media2
     restart: no
     ports:
       - "5080:8096"
